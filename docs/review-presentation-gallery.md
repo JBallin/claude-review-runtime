@@ -496,7 +496,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:presentation-owner-phase:running -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -766,7 +766,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:presentation-owner-phase:running -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -1847,7 +1847,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22repository%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22repository%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -1914,7 +1914,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22runtime%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22runtime%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -1981,7 +1981,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22runtime%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22runtime%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -2048,7 +2048,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22workflow%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22workflow%22%2C%22requested_effort%22%3A%22high%22%2C%22requested_model%22%3A%22opus%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22high%22%2C%22requested_model%22%3A%22opus%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -2966,7 +2966,7 @@ The Claude Review Check is unavailable for this attempt. Completion is unverifie
 <!-- claude-review-runtime:presentation-owner-phase:running -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3024,7 +3024,7 @@ This attempt can’t publish a Claude Review Check.
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22runtime%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22runtime%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3093,7 +3093,7 @@ This attempt can’t publish a Claude Review Check.
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22runtime%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22runtime%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3162,7 +3162,7 @@ This attempt can’t publish a Claude Review Check.
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22runtime%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22runtime%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3396,7 +3396,7 @@ See the [review guide](https://github.com/JBallin/claude-review-runtime/blob/mai
 <!-- claude-review-runtime:presentation-owner-phase:running -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3449,7 +3449,7 @@ This attempt does not cover the current PR commit.
 <!-- claude-review-runtime:presentation-owner-phase:running -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3502,7 +3502,7 @@ This attempt does not cover integration with the current target commit.
 <!-- claude-review-runtime:presentation-owner-phase:running -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |
@@ -3566,7 +3566,7 @@ This attempt does not cover the PR’s current target branch.
 <!-- claude-review-runtime:claude-review-last-reviewed-selection:%7B%22configuration%22%3A%7B%22diagnostics%22%3A%5B%5D%2C%22effort_source%22%3A%22runtime%22%2C%22errors%22%3A%5B%5D%2C%22model_source%22%3A%22runtime%22%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%2C%22version%22%3A2%7D%2C%22execution_attempt%22%3A1%2C%22generation%22%3A%22471ebca794d195ca00fe73c01df7bf7aadc0ba022c8cf14e57d4916c606c2c20%22%2C%22model_evidence%22%3A%22observed%22%2C%22models%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22observed_effort%22%3Anull%2C%22primary_model_evidence%22%3A%7B%22assistant%22%3A%5B%22claude-sonnet-5-5%22%5D%2C%22attempt%22%3A1%2C%22initialization%22%3A%22claude-sonnet-5-5%22%7D%2C%22requested_effort%22%3A%22medium%22%2C%22requested_model%22%3A%22sonnet%22%7D -->
 
 <details>
-<summary><strong>Claude Review</strong>: 🔄 In progress</summary>
+<summary><strong>Claude Review</strong>: 🔄 Running</summary>
 
 | Status | Commit | Review trigger |
 | --- | --- | --- |

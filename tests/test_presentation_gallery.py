@@ -496,7 +496,7 @@ class PresentationGalleryTests(unittest.TestCase):
                                   + (" | Manual request |" if case_id.endswith("-manual") else " | Draft marked ready |"), details)
                     self.assertNotIn("✅ **Completed**", visible)
                     self.assertNotIn("⚠️ **Findings**", visible)
-                    self.assertIn("🔄 In progress</summary>" if group == "running-unavailable" else "❌ Check unavailable</summary>", visible)
+                    self.assertIn("🔄 Running</summary>" if group == "running-unavailable" else "❌ Check unavailable</summary>", visible)
                     if group == "publication-incomplete":
                         self.assertIn("The result could not be published to the Claude Review Check.", visible)
                     else:
@@ -579,13 +579,13 @@ class PresentationGalleryTests(unittest.TestCase):
         for case_id, outcome in {
             "current-clean": "✅ Completed",
             "current-findings": "⚠️ Findings",
-            "selection-running": "🔄 In progress",
+            "selection-running": "🔄 Running",
             "incomplete-unknown": "❌ Incomplete",
             "cancelled": "❌ Cancelled",
             "changed-head": "⚠️ Stale",
             "baseline-clean": "⚠️ Completed with warning",
             "baseline-findings": "⚠️ Findings with warning",
-            "running-history-clean": "🔄 In progress",
+            "running-history-clean": "🔄 Running",
         }.items():
             with self.subTest(case_id=case_id):
                 collapsed, expanded = review_parts(cases[case_id])
@@ -709,7 +709,7 @@ class PresentationGalleryTests(unittest.TestCase):
                 continue
             with self.subTest(case_id=case_id):
                 collapsed, expanded = review_parts(body)
-                self.assertIn("🔄 In progress</summary>", collapsed)
+                self.assertIn("🔄 Running</summary>", collapsed)
                 current, _, previous = expanded.partition("**Previous completed review**")
                 self.assertNotIn("**Turns:**", current)
                 if previous:

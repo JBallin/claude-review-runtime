@@ -1776,7 +1776,7 @@ def status_comment_body(head_sha, base_ref, state, *, check_available=True, last
         notices.append(messages[state])
     attempt_reason = (reason or "").removeprefix(STATUS_REASONS["stale"] + " ")
     if active:
-        outcome = "🔄 In progress"
+        outcome = "🔄 Running"
     elif state == "stale" and not base_advanced:
         outcome = "⚠️ Stale"
     elif state == "publication_incomplete":

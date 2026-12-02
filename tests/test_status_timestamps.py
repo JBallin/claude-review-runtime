@@ -43,7 +43,7 @@ class StatusTimestampTests(unittest.TestCase):
                     running = "**Running**"
                     self.assertIn(running + " started " + check.relative_time(START), details)
                     self.assertEqual(details.count(check.relative_time(START)), 1)
-                    self.assertIn("In progress</summary>", visible)
+                    self.assertIn("Running</summary>", visible)
                     self.assertNotIn("in progress", visible)
                     self.assertEqual(check.status_state(self.api.status), "in_progress")
                     self.assertEqual(check.status_owner(self.api.status), owner)
@@ -102,7 +102,7 @@ class StatusTimestampTests(unittest.TestCase):
                         body = check.status_comment_body(HEAD, "main", state, owner=owner,
                             owner_running=True, last_review=history)
                         visible = review_parts(body)[0]
-                        self.assertIn("In progress", visible)
+                        self.assertIn("Running", visible)
                         self.assertNotIn("<relative-time", body)
                         self.assertNotIn(" started ", visible)
         body = check.status_comment_body(HEAD, "main", "in_progress")
