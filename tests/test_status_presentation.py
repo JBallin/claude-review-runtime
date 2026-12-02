@@ -168,7 +168,7 @@ class StatusPresentationTests(unittest.TestCase):
                     self.assertIn('**Previous completed review**', body.split('<details>', 1)[1])
                     self.assertEqual(check.status_state(self.api.status), 'stale')
                     self.assertTrue(check.status_owner_running(self.api.status))
-                    self.assertIn('In progress</summary>', visible)
+                    self.assertIn('Running</summary>', visible)
                     self.assertEqual(visible.count('does not cover the current PR commit'), 1)
 
     def test_running_copy_is_compact_but_unavailable_check_warning_remains(self):
@@ -247,7 +247,7 @@ class StatusPresentationTests(unittest.TestCase):
         self.api.pr['head']['sha'] = OTHER
         check.best_effort_status(OTHER, 'stale')
         visible, details = review_parts(self.api.status['body'])
-        self.assertIn('🔄 In progress</summary>', visible)
+        self.assertIn('🔄 Running</summary>', visible)
         self.assertIn('This attempt does not cover the current PR commit.', visible)
         self.assertNotIn('**Last completed review**', visible)
         started = check.relative_time(check.owner_start_time(check.status_owner(self.api.status)))
